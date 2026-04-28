@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Database
+tokens.db
+agents.db
+*.db
+
+# Logs
+*.log
+/tmp/
+
+# Config
+alerts.json
+settings.local.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.env
+.env.local
+.env.*.local
+
+# Temp
+/tmp/
+*.pid
+*.sock
